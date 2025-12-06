@@ -1,0 +1,357 @@
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+}
+
+.container {
+  width: auto;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.header {
+  padding: 2.4em 8em;
+  box-sizing: border-box;
+}
+.header .header-item {
+  display: flex;
+  justify-content: space-between; /* 3 phần: logo - menu - icon */
+  align-items: center;
+}
+.item {
+  display: flex;
+  gap: 6em;
+}
+
+.icon li {
+  display: flex;
+  gap: 3em;
+}
+
+.banner {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.banner img {
+  width: 100%;
+  object-fit: contain; /* giữ nguyên toàn bộ ảnh */
+}
+
+.banner .event {
+  background-color: #fff3e3;
+  padding: 3em;
+  position: absolute;
+  width: 50%;
+  margin: 0px 4em;
+  border-radius: 0.4em;
+  box-sizing: border-box;
+}
+
+.banner .event h1 {
+  color: #b88e2f;
+  margin: 0em;
+  box-sizing: border-box;
+}
+
+.banner .event .buy-now {
+  display: flex;
+  color: white;
+  font-weight: 600;
+  margin-top: 3.8em;
+  width: 30%;
+  height: 50px;
+  background-color: #b88e2f;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  box-sizing: border-box;
+}
+
+.main {
+  margin-top: 3em;
+  box-sizing: border-box;
+}
+
+.browse {
+  width: 90%;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.browse .title-browse {
+  text-align: center;
+}
+
+.browse .title-browse h2 {
+  margin-bottom: 8em;
+}
+
+.browse .title-browse p {
+  margin-top: 0px;
+  color: #e2e2e2;
+}
+
+.browse .container-browse {
+  display: flex;
+  gap: 1em;
+}
+
+.browse .container-browse .card {
+  flex: 1 1 320px; /* co giãn, tối thiểu 320px */
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden; /* quan trọng để bo góc ảnh */
+}
+
+.browse .container-browse .card img {
+  width: 100%;
+  object-fit: contain;
+  height: auto;
+  aspect-ratio: 3/ 4; /* portrait — thay 4/5 hoặc 2/3 nếu cần */
+  object-fit: cover; /* crop, giữ trung tâm */
+  object-position: center; /* crop ở tâm ảnh */
+  display: block;
+  transition: transform 0.35s ease;
+  margin-bottom: 1em;
+  box-sizing: border-box;
+}
+
+.browse .container-browse .card p {
+  text-align: center;
+}
+
+.our-products {
+  width: 90%;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.products {
+  padding: 5em;
+}
+
+.product-cards {
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.4em;
+  max-width: 1100px;
+}
+
+.product-card .product-image {
+  position: relative;
+}
+
+.product-card .product-image .overlay {
+  position: absolute;
+  inset: 0;
+  left: -300px;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.product-card .product-image .overlay button {
+  font-size: small;
+  width: 160px;
+  color: #898989;
+  background-color: #fff;
+  border: none;
+  margin-bottom: 20px;
+}
+
+.product-card .product-image .overlay .actions {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.product-card .product-image:hover .overlay {
+  opacity: 1;
+  left: 0px;
+}
+
+.product-card .product-image .discount-badge {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 4em;
+
+  background-color: #e97171;
+  padding: 1.8em 1em;
+  text-align: center;
+  color: #fff;
+  border-radius: 50%;
+}
+
+.product-cards .product-card {
+  flex: 1 1 320px;
+}
+
+.product-cards .product-card img {
+  width: 100%;
+  object-fit: contain;
+  aspect-ratio: 3/4;
+  height: auto;
+  object-fit: cover;
+  margin-bottom: 1em;
+  object-position: center;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.product-cards .product-card .title-card p {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #898989;
+}
+
+.product-cards .product-card .title-card .product-price {
+  display: flex;
+  gap: 3em;
+}
+
+.product-cards .product-card .title-card .product-price .current-price {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.product-cards .product-card .title-card .product-price .old-price {
+  color: #b0b0b0;
+  text-decoration: line-through;
+}
+
+.our-products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.our-products button {
+  background-color: white;
+  color: #b88e2f;
+  border-color: #b88e2f;
+  width: 150px;
+  height: 40px;
+  font-weight: 600;
+}
+
+.slider-container {
+  background-color: #fcf8f3;
+  margin-top: 4em;
+  padding: 2em;
+  display: grid;
+  grid-template-columns: repeat(1, 250px 1fr);
+}
+
+.footer {
+  margin-top: 4em;
+  border-top: 1px solid #c7c7c7;
+}
+
+.footer-container {
+  margin: 40px 60px;
+  border-bottom: 1px solid #c7c7c7;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 4em; /* khoảng cách giữa các cột */
+  width: 80%; /* hoặc 100% tùy layout */
+  margin: 0 auto; /* căn giữa footer trong trang */
+  align-items: baseline; /* căn đỉnh trên cùng */
+  justify-content: space-between; /* giúp các cột giãn đều hơn */
+}
+
+.footer .footer-container h2 {
+  margin-bottom: 5em;
+}
+
+.footer .footer-container p {
+  margin-bottom: 5em;
+  color: #9f9f9f;
+}
+
+.footer .address address {
+  color: #c7c7c7;
+  font-style: normal;
+  font-size: 1.4rem;
+}
+
+.footer .footer-container ul {
+  padding-left: 0em;
+}
+
+.footer .footer-container ul li {
+  margin-bottom: 2em;
+}
+
+.newsletter .newletter-form {
+  display: flex;
+  gap: 1em;
+}
+
+.newsletter .newletter-form input {
+  border: none;
+  border-bottom: 0.1em solid black;
+}
+
+.copyright p {
+  margin-left: 7em;
+}
+
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .header {
+    position: relative;
+  }
+
+  /* Ẩn menu mặc định, hiện icon */
+  .menu {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: white;
+    width: 200px;
+    border: 0.1em solid #ccc;
+    display: none;
+    flex-direction: column;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  /* Khi checkbox được bật -> hiện menu */
+  #menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+
+  .item {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .item li {
+    padding: 1em;
+    border-bottom: 1px solid #eee;
+  }
+}
